@@ -124,6 +124,7 @@ You can find the FAQ [here](./FAQ.md).
 * [SuperSonic16](https://github.com/TheSuperSonic16): for creating & adding some stuff to the Sonic CD mod loader that I asked for.
 * [biscuitball425](https://github.com/biscuitball425): for creating the header logo along with similar assets.
 * Everyone in the [Retro Engine Modding Server](https://dc.railgun.works/retroengine) for being supportive of me and for giving me a place to show off these things that I've found.
+* [juiceala](https://retrogametalk.com/members/juiceala.27541/): for QA testing the PlayStation port.
 
 # Contact:
 Join the [Retro Engine Modding Discord Server](https://dc.railgun.works/retroengine) for any extra questions you may need to know about the decompilation or modding it.
